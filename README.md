@@ -1,15 +1,10 @@
-# Salam, I'm Hakim 👋
+# السلام عليكم 👋
 
-Welcome to my GitHub profile.
+Welcome to this GitHub space.
 
-I'm learning GitHub properly and building small, useful projects step by step.
+A place for learning, exploring open-source software security and developer and AI tools, and building small, useful projects step by step.
 
 ## Interests
 - Open-source software security
 - Developer and AI tools
 - Learning by building
-
-## Currently
-- Setting up my GitHub account cleanly
-- Exploring useful open-source projects
-- Planning my first small project of my own
